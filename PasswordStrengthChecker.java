@@ -10,6 +10,13 @@ public class PasswordStrengthChecker {
         String password = scanner.nextLine();
 
         boolean hasLength = password.length() >= 8;
+        boolean hasNumber = false;
+
+        for (int i = 0; i < password.length(); i++) {
+            if (Character.isDigit(password.charAt(i))) {
+                hasNumber = true;
+            }
+        }
 
         if (hasLength) {
             System.out.println("Length requirement met.");
@@ -17,6 +24,11 @@ public class PasswordStrengthChecker {
             System.out.println("Length requirement not met.");
         }
 
+        if (hasNumber) {
+            System.out.println("Number requirement met.");
+        } else {
+            System.out.println("Number requirement not met.");
+        }
 
         scanner.close();
     }
