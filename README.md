@@ -203,7 +203,7 @@ The initial MVP is complete, and all MVP features have been implemented. The pro
 
 ## Demo
 
-Video link coming soon.
+[Watch the Project Demo](https://youtu.be/wd9HQSGAYFU)
 
 ## Author
 
