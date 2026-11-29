@@ -130,7 +130,7 @@ All six test cases produced the expected results.
 
 Features I might add in future versions:
 
-- [ ] Give detailed suggestions for improving passwords.
+- [x] Give detailed suggestions for improving passwords.
 - [ ] Add a graphical user interface.
 - [ ] Create a random password generator.
 
