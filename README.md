@@ -26,6 +26,8 @@ Each requirement that is met adds one point to the password strength score.
 | 2 | Medium |
 | 3 | Strong |
 
+The program also provides suggestions based on which requirements were not met.
+
 These ratings are based on the program's basic rules and do not guarantee that a password is secure.
 
 ## MVP Features
@@ -78,15 +80,18 @@ I built the project in smaller steps and used Git commits to track my progress.
 6. Add a special character check.
 7. Implement the password strength scoring system.
 8. Test the completed program and update the documentation.
+9. Implement password improvement suggestions on a separate feature branch.
+10. Test the suggestions feature and merge it into the main branch.
+11. Add code comments and improve readability.
 
 ## Setup
 
-Make sure the Java Development Kit (JDK) is installed on computer.
+Make sure the Java Development Kit (JDK) is installed on your computer.
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/sripuramsreshtajava-password-strength-checker.git
+git clone https://github.com/sripuramsreshta/java-password-strength-checker.git
 cd java-password-strength-checker
 ```
 
@@ -110,6 +115,7 @@ No external libraries or databases are required.
 2. Enter a sample password when prompted.
 3. View which requirements were met.
 4. View the final password strength rating.
+5. Review the suggestions for improving the password.
 
 ## Testing
 
@@ -126,19 +132,31 @@ I tested the program with different passwords to make sure the requirements and 
 
 All six test cases produced the expected results.
 
+The password improvement suggestions feature was also tested to make sure the program provides suggestions based on missing requirements.
+
+## Schedule Feature
+
+After completing the MVP, I added detailed password improvement suggestions. Instead of only displaying a strength rating, the program now tells users which requirements their password is missing and how they can improve it.
+
+This feature was developed on a separate feature branch, tested, and merged into the main branch through a pull request.
+
 ## Roadmap
 
-Features I might add in future versions:
+Additional features beyond the initial MVP:
 
 - [x] Give detailed suggestions for improving passwords.
 - [ ] Add a graphical user interface.
 - [ ] Create a random password generator.
 
-These features are not part of the initial MVP.
+The password improvement suggestions feature has been completed. The remaining features are possible improvements for future versions.
 
 ## Project Status
 
-The initial MVP is complete. All planned features have been implemented and the program has passed all six manual test cases.
+The initial MVP is complete, and all MVP features have been implemented. The program passed all six manual test cases. The additional password improvement suggestions feature has also been implemented, tested, and merged into the main branch.
+
+## Video Walkthrough
+
+Video link coming soon.
 
 ## Author
 
