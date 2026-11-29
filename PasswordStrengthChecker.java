@@ -8,6 +8,13 @@ public class PasswordStrengthChecker {
         System.out.println("Welcome to the Password Strength Checker!");
         System.out.println("Enter a password:");
 
+        // Prevent the program from crashing if no input is avaliable
+        if (!scanner.hasNextLine()) {
+            System.out.println("No Password input received.");
+            scanner.close();
+            return;
+        }
+
         String password = scanner.nextLine();
 
         //Track which password requirements are met
@@ -15,19 +22,19 @@ public class PasswordStrengthChecker {
         boolean hasNumber = false;
         boolean hasSpecial = false;
 
-        //Check for numbers and special characters in a single loop
+        // Use one loop to check both requirements without scanning the password twice
         for (int i = 0; i < password.length(); i++) {
             char c = password.charAt(i);
 
             if (Character.isDigit(c)) {
                 hasNumber = true;
             }
-            //Exclude spaces from the special character check
+            //Exclude whitespace so spaces do not counts as special characters
             if (!Character.isLetterOrDigit(c) && !Character.isWhitespace(c)) {
                 hasSpecial = true;
             }
         }
-        // Award one point for each requirement that is met
+        // Give each requirement equal weight to keep the scoring system simple
         int score = 0;
 
         if (hasLength) {
@@ -59,7 +66,7 @@ public class PasswordStrengthChecker {
             System.out.println("Password strength: Weak");
         }
 
-    //Provide suggestions based on missing requirements
+    // Reuse the existing booleans so suggestions match the scoring results
 System.out.println("\nSuggestions:");
 
 if (score == 3) {
