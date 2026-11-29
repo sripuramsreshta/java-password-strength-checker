@@ -4,39 +4,45 @@ A simple Java program that checks password strength based on a few basic securit
 
 ## The Problem
 
-Weak passwords can put personal accounts at risk. If someone uses a weak password, their personal information could be stolen or exposed. I wanted to make something that helps people check how secure their passwords are.
+Weak passwords can put personal accounts at risk. I wanted to make something that helps people understand whether their passwords meet basic security requirements.
 
 ## Project Goal
 
-The goal of this project is to create a simple password strength checker using Java. It will help users understand whether their passwords meet basic security requirements.
+The goal of this project was to create a simple password strength checker using Java that runs locally in the terminal.
 
 ## How It Works
 
-The user will enter a password, and the program will check it against three requirements:
+The user enters a password, and the program checks three requirements:
 
 - Is the password at least 8 characters long?
 - Does the password contain at least one number?
 - Does the password contain at least one special character?
 
-Based on how many requirements are met, the program will display a strength rating of Weak, Medium, or Strong.
+Each requirement that is met adds one point to the password strength score.
+
+| Score | Strength |
+| --- | --- |
+| 0-1 | Weak |
+| 2 | Medium |
+| 3 | Strong |
+
+These ratings are based on the program's basic rules and do not guarantee that a password is secure.
 
 ## MVP Features
 
-The first version of the program will:
-
-- Allow users to enter a password.
-- Check the password's length.
-- Check for numbers.
-- Check for special characters.
-- Calculate and display a password strength rating.
+- [x] Allow users to enter a password.
+- [x] Check password length.
+- [x] Check for numbers.
+- [x] Check for special characters.
+- [x] Calculate and display a password strength rating.
 
 ## System Diagram
 
-The flowchart below shows how the program will check each requirement and calculate the password strength.
+The flowchart below shows how the program checks each requirement and calculates password strength.
 
 ![System Diagram](System%20Diagram.drawio.png)
 
-The original editable diagram is also included in this repository as `System-Diagram.drawio`.
+The original editable diagram is included as `System-Diagram.drawio`.
 
 ## Eisenhower Matrix
 
@@ -60,37 +66,65 @@ The complete matrix is available in `Eisenhower-Matrix.pdf`.
 - **Data Storage:** No database needed
 - **External APIs:** None
 
-The program will run locally in the terminal.
+## Development Process
 
-## Development Plan
-
-I plan to build the project in smaller steps so that each part can be tested before moving on.
+I built the project in smaller steps and used Git commits to track my progress.
 
 1. Set up the GitHub repository and project files.
 2. Create the Java program and set up user input.
-3. Add a check for password length.
-4. Add a check for numbers.
-5. Add a check for special characters.
-6. Create a system for calculating password strength.
-7. Display the strength rating to the user.
-8. Test the program with different passwords and fix any issues.
-
-Each step will be tracked using Git commits.
+3. Add a password length check.
+4. Add a number check using a separate feature branch.
+5. Merge the feature branch into the main branch.
+6. Add a special character check.
+7. Implement the password strength scoring system.
+8. Test the completed program and update the documentation.
 
 ## Setup
 
-This project is currently in the planning stage. Once the Java program is completed, users will need Java installed on their computer to run it.
+Make sure the Java Development Kit (JDK) is installed on computer.
 
-The program will not require a database or any external libraries.
+Clone the repository:
+
+```bash
+git clone https://github.com/sripuramsreshtajava-password-strength-checker.git
+cd java-password-strength-checker
+```
+
+Compile the program:
+
+```bash
+javac PasswordStrengthChecker.java
+```
+
+Run the program:
+
+```bash
+java PasswordStrengthChecker
+```
+
+No external libraries or databases are required.
 
 ## Usage
 
-Once completed, the program will work as follows:
-
 1. Run the Java program.
-2. Enter a password when prompted.
-3. The program checks the password requirements.
-4. The program displays a strength rating.
+2. Enter a sample password when prompted.
+3. View which requirements were met.
+4. View the final password strength rating.
+
+## Testing
+
+I tested the program with different passwords to make sure the requirements and strength ratings worked correctly.
+
+| Test Input | Expected Result | Actual Result | Status |
+| --- | --- | --- | --- |
+| hello | Weak | Weak | Pass |
+| hello123 | Medium | Medium | Pass |
+| hello123! | Strong | Strong | Pass |
+| abcdefgh | Weak | Weak | Pass |
+| abc1! | Medium | Medium | Pass |
+| Empty input | Weak | Weak | Pass |
+
+All six test cases produced the expected results.
 
 ## Roadmap
 
@@ -104,9 +138,7 @@ These features are not part of the initial MVP.
 
 ## Project Status
 
-Currently in the planning and design stage.
-
-The Eisenhower Matrix, system diagram, and development plan have been completed. The next step is to begin implementing the Java program.
+The initial MVP is complete. All planned features have been implemented and the program has passed all six manual test cases.
 
 ## Author
 
