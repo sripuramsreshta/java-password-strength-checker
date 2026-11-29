@@ -56,6 +56,25 @@ public class PasswordStrengthChecker {
             System.out.println("Password strength: Weak");
         }
 
+       
+System.out.println("\nSuggestions:");
+
+if (score == 3) {
+    System.out.println("Your password meets all three requirements.");
+} else {
+    if (!hasLength) {
+        System.out.println("- Use at least 8 characters.");
+    }
+
+    if (!hasNumber) {
+        System.out.println("- Add at least one number.");
+    }
+
+    if (!hasSpecial) {
+        System.out.println("- Add at least one special character.");
+    }
+}
+
         scanner.close();
     }
 }
