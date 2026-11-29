@@ -30,6 +30,16 @@ The program also provides suggestions based on which requirements were not met.
 
 These ratings are based on the program's basic rules and do not guarantee that a password is secure.
 
+### System Diagram
+
+The flowchart below shows how the original MVP checks each requirement and calculates password strength.
+
+![System Diagram](System%20Diagram.drawio.png)
+
+The original editable diagram is included as `System-Diagram.drawio`.
+
+The final version also displays improvement suggestions after calculating the password strength rating.
+
 ## MVP Features
 
 - [x] Allow users to enter a password.
@@ -37,14 +47,6 @@ These ratings are based on the program's basic rules and do not guarantee that a
 - [x] Check for numbers.
 - [x] Check for special characters.
 - [x] Calculate and display a password strength rating.
-
-## System Diagram
-
-The flowchart below shows how the program checks each requirement and calculates password strength.
-
-![System Diagram](System%20Diagram.drawio.png)
-
-The original editable diagram is included as `System-Diagram.drawio`.
 
 ## Eisenhower Matrix
 
@@ -67,6 +69,7 @@ The complete matrix is available in `Eisenhower-Matrix.pdf`.
 - **Version Control:** Git and GitHub
 - **Data Storage:** No database needed
 - **External APIs:** None
+- **External Libraries:** None
 
 ## Development Process
 
@@ -83,10 +86,25 @@ I built the project in smaller steps and used Git commits to track my progress.
 9. Implement password improvement suggestions on a separate feature branch.
 10. Test the suggestions feature and merge it into the main branch.
 11. Add code comments and improve readability.
+12. Improve explanatory comments and add basic input error handling.
 
 ## Setup
 
-Make sure the Java Development Kit (JDK) is installed on your computer.
+### Requirements
+
+- Java Development Kit (JDK 17 or newer)
+- Git
+- A terminal or command prompt
+
+Java can be downloaded from https://adoptium.net/ and Git can be downloaded from https://git-scm.com/.
+
+Check that Java and Git are installed:
+
+```bash
+java -version
+javac -version
+git --version
+```
 
 Clone the repository:
 
@@ -117,6 +135,21 @@ No external libraries or databases are required.
 4. View the final password strength rating.
 5. Review the suggestions for improving the password.
 
+### Example Input and Output
+
+```text
+Welcome to the Password Strength Checker!
+Enter a password:
+hello123
+Length requirement met.
+Number requirement met.
+Special character requirement not met.
+Password strength: Medium
+
+Suggestions:
+- Add at least one special character.
+```
+
 ## Testing
 
 I tested the program with different passwords to make sure the requirements and strength ratings worked correctly.
@@ -130,9 +163,11 @@ I tested the program with different passwords to make sure the requirements and 
 | abc1! | Medium | Medium | Pass |
 | Empty input | Weak | Weak | Pass |
 
-All six test cases produced the expected results.
+All six test cases produced the expected results during MVP testing.
 
 The password improvement suggestions feature was also tested to make sure the program provides suggestions based on missing requirements.
+
+The program includes basic error handling for situations where no input is available.
 
 ## Schedule Feature
 
@@ -142,19 +177,31 @@ This feature was developed on a separate feature branch, tested, and merged into
 
 ## Roadmap
 
-Additional features beyond the initial MVP:
+### Completed MVP Tasks
+
+- [x] Set up the GitHub repository.
+- [x] Create project planning documents.
+- [x] Implement password input.
+- [x] Check password length.
+- [x] Check for numbers.
+- [x] Check for special characters.
+- [x] Calculate and display password strength.
+- [x] Test the MVP.
+- [x] Write setup and usage instructions.
+- [x] Add explanatory code comments.
+- [x] Add basic input error handling.
+
+### Schedule Features
 
 - [x] Give detailed suggestions for improving passwords.
 - [ ] Add a graphical user interface.
 - [ ] Create a random password generator.
 
-The password improvement suggestions feature has been completed. The remaining features are possible improvements for future versions.
-
 ## Project Status
 
-The initial MVP is complete, and all MVP features have been implemented. The program passed all six manual test cases. The additional password improvement suggestions feature has also been implemented, tested, and merged into the main branch.
+The initial MVP is complete, and all MVP features have been implemented. The program passed all six original manual test cases. The additional password improvement suggestions feature has also been implemented, tested, and merged into the main branch.
 
-## Video Walkthrough
+## Demo
 
 Video link coming soon.
 
